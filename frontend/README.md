@@ -14,3 +14,9 @@ For local image-search use, set `NEXT_PUBLIC_IMAGE_SEARCH_API_URL` in `frontend/
 ## User roles
 
 Admins can add, edit, and delete countries and currencies. Regular users can browse them and manage their own banknotes.
+
+## Progressive Web App
+
+Install **Banknote Manager** on your device using **Install app** or your browser’s install menu. On iPhone or iPad, use Safari’s **Share → Add to Home Screen**.
+
+After your first online visit, an offline page with a retry link is available without internet. Viewing or editing your collection, signing in, searching, and checking valuations require a connection.
