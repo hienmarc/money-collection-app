@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   description: "Manage your banknote collection with ease",
   applicationName: "Banknote Collection Manager",
   appleWebApp: { capable: true, title: "Banknote Manager", statusBarStyle: "default" },
-  icons: { apple: "/icons/apple-touch-icon.png" },
+  icons: { apple: "/icons/mca-apple-touch.png" },
 }
 
 export const viewport: Viewport = {

@@ -1,7 +1,7 @@
 // Bump this version whenever the offline page or icons change.
-const CACHE_NAME = 'money-collection-pwa-v3'
+const CACHE_NAME = 'money-collection-pwa-v4'
 const OFFLINE_URL = '/offline.html'
-const PUBLIC_ASSETS = [OFFLINE_URL, '/icons/icon-192.png', '/icons/icon-512.png', '/icons/apple-touch-icon.png']
+const PUBLIC_ASSETS = [OFFLINE_URL, '/icons/mca-192.png', '/icons/mca-512.png', '/icons/mca-apple-touch.png']
 
 self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE_NAME).then((cache) => cache.addAll(PUBLIC_ASSETS)))
