@@ -1,5 +1,5 @@
 // Bump this version whenever the offline page or icons change.
-const CACHE_NAME = 'money-collection-pwa-v4'
+const CACHE_NAME = 'money-collection-pwa-v1'
 const OFFLINE_URL = '/offline.html'
 const PUBLIC_ASSETS = [OFFLINE_URL, '/icons/mca-192.png', '/icons/mca-512.png', '/icons/mca-apple-touch.png']
 
