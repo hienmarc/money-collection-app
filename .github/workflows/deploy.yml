@@ -200,11 +200,4 @@ jobs:
 
       - name: Run seed script (dev only)
         if: github.ref_name != 'main'
-        run: |
-          PGPASSWORD="$SUPABASE_DB_PASSWORD" psql \
-            -h "aws-0-${{ vars.SUPABASE_REGION }}.pooler.supabase.com" \
-            -U "postgres.$SUPABASE_PROJECT_ID" \
-            -p 5432 \
-            -d postgres \
-            -v ON_ERROR_STOP=1 \
-            -f supabase/seed.sql
+        run: supabase db query --remote --file supabase/seed.sql --yes
