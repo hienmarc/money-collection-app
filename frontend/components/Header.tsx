@@ -16,6 +16,7 @@ import {
 } from '@/components/ui/dropdown-menu'
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar'
 import Link from 'next/link'
+import PwaSupport from '@/components/PwaSupport'
 
 interface HeaderProps {
   sidebarOpen: boolean
@@ -70,6 +71,7 @@ const Header = ({ sidebarOpen, setSidebarOpen }: HeaderProps) => {
         </div>
 
         <div className="flex items-center gap-4">
+          <PwaSupport />
           {loading ? (
             <div className="h-8 w-8 rounded-full bg-gray-200 animate-pulse" />
           ) : user ? (
